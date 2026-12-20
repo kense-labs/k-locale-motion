@@ -11,5 +11,10 @@ fn main() {
 
     let ess = locale_motion::reduce_motion(300, true, true);
     assert(ess.ok && ess.duration_ms == 50 && !ess.parallax_allowed);
+    assert(locale_motion::motion_diagnostic(0) == "ok");
+    assert(locale_motion::motion_diagnostic(1) == "invalid_motion_duration");
+    assert(locale_motion::motion_diagnostic(99) == "unknown_error");
+    let cov_full = locale_motion::reduce_motion(300, false, false);
+    assert(cov_full.ok && cov_full.duration_ms == 300 && cov_full.parallax_allowed);
     print("E2E OK");
 }
