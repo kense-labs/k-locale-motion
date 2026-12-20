@@ -1,6 +1,6 @@
 # k-locale-motion
 
-K1318 · 动态效果偏好 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1318 · 动态效果偏好 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 prefers-reduced-motion 动态效果降级引擎，在用户开启减弱动态偏好时将平移动画压缩为瞬时或柔和淡入并禁用视差。
 
@@ -11,7 +11,7 @@ prefers-reduced-motion 动态效果降级引擎，在用户开启减弱动态偏
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import locale_motion;`：
 
 ```sh
-k add kense-labs/k-locale-motion --version "^0.1.0"
+k add kense-labs/k-locale-motion --version "^0.1.1"
 k lock
 k audit
 ```
