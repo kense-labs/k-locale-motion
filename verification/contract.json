@@ -1,0 +1,8 @@
+{
+  "scope": "prefers-reduced-motion 动态效果降级引擎，在用户开启减弱动态偏好时将平移动画压缩为瞬时或柔和淡入并禁用视差。",
+  "domain": "原动画时长、偏好开关与动画类型共 48 组动态偏好降级验证。",
+  "mutant": [
+    "    if reduced_pref {",
+    "    if false {"
+  ]
+}
