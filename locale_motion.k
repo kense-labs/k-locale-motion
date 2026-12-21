@@ -10,14 +10,14 @@ struct MotionPlan {
     parallax_allowed: bool = true,
 }
 
-fn motion_diagnostic(rc: i64) -> const u8[:] {
+inline fn motion_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_motion_duration"; }
     return "unknown_error";
 }
 
 // essential: true keeps short fade (<=50ms), false drops to 0ms
-fn reduce_motion(orig_ms: i64, reduced_pref: bool, essential: bool) -> MotionPlan {
+inline fn reduce_motion(orig_ms: i64, reduced_pref: bool, essential: bool) -> MotionPlan {
     if orig_ms < 0 || orig_ms > 10000 {
         return MotionPlan { ok: false, rc: 1, .. };
     }
